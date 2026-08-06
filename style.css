@@ -1,0 +1,338 @@
+:root {
+  --text-color: #4A342A;       /* Espresso */
+  --link-color: #B2967D;       /* Camel */
+  --background-color: #F5F1EA; /* Linen */
+  --card-color: #ffffff;
+  --khaki: #D7C9B8;
+  --cocoa: #7D5A44;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.7;
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+/* ============ Navbar ============ */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: var(--text-color);
+}
+
+nav .left a {
+  color: var(--background-color);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+nav .right {
+  display: flex;
+  gap: 25px;
+}
+
+nav .right a {
+  color: var(--khaki);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  transition: color .2s ease;
+}
+
+nav .right a i {
+  font-size: 18px;
+}
+
+nav .right a:hover {
+  color: var(--background-color);
+}
+
+/* ============ SECTION 1: Hero ============ */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 80px 50px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-section .text {
+  flex: 3;
+}
+
+.hero-section .text h2 {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.hero-section .text p {
+  color: var(--cocoa);
+  font-size: 16px;
+  max-width: 55ch;
+  margin-bottom: 26px;
+}
+
+.hero-section .links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 2px solid var(--link-color);
+  border-radius: 30px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  color: var(--text-color);
+  font-size: 14.5px;
+  transition: all .2s ease;
+}
+
+.hero-section .links a:hover {
+  background-color: var(--link-color);
+  color: #ffffff;
+}
+
+.hero-section .headshot {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-section .headshot img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 6px solid var(--card-color);
+  box-shadow: 0 20px 40px -15px rgba(74, 52, 42, .35);
+}
+
+/* ============ SECTION 2: About Me ============ */
+.about-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 70px 50px 20px;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  color: var(--cocoa);
+  font-size: 15.5px;
+}
+
+/* ============ SECTION 3: Skills ============ */
+.skills-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 50px 70px;
+  text-align: center;
+}
+
+.skills-section h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.skills-section .cells {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.skills-section .cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 160px;
+  padding: 24px 15px;
+  border: 1.5px solid var(--khaki);
+  border-radius: 10px;
+  background-color: var(--card-color);
+  transition: transform .2s ease, border-color .2s ease;
+}
+
+.skills-section .cell:hover {
+  transform: translateY(-4px);
+  border-color: var(--link-color);
+}
+
+.skills-section .cell i {
+  font-size: 32px;
+  color: var(--cocoa);
+}
+
+.skills-section .cell span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ============ SECTION 3: Projects ============ */
+.projects-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 70px 50px;
+}
+
+.projects-section h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.project-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.project-card {
+  border: 1.5px solid var(--khaki);
+  border-radius: 10px;
+  padding: 26px;
+  background-color: var(--card-color);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 25px -14px rgba(74, 52, 42, .25);
+}
+
+.project-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 14px;
+  color: var(--cocoa);
+}
+
+.project-card .tag {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  color: var(--link-color);
+}
+
+/* ============ SECTION 4: Contact ============ */
+.contact-section {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 70px 50px 90px;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.contact-section p {
+  color: var(--cocoa);
+  margin-bottom: 26px;
+}
+
+.contact-section .links {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.contact-section .links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 26px;
+  border: 2px solid var(--link-color);
+  border-radius: 30px;
+  color: var(--text-color);
+  transition: all .2s ease;
+}
+
+.contact-section .links a:hover {
+  background-color: var(--link-color);
+  color: #ffffff;
+}
+
+/* ============ Footer ============ */
+footer {
+  text-align: center;
+  padding: 22px;
+  background-color: var(--text-color);
+  color: var(--khaki);
+  font-size: 13px;
+}
+
+/* ============ Responsive ============ */
+@media (max-width: 850px) {
+  .hero-section .text h2 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 740px) {
+  .hero-section {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 60px 30px;
+  }
+
+  .hero-section .links {
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .project-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .hero-section .headshot img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .about-section, .skills-section, .projects-section, .contact-section {
+    padding: 50px 25px;
+  }
+}
